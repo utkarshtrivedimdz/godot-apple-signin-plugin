@@ -1,0 +1,25 @@
+# Swift Build
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.dSYM/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Build artifacts
+*.framework/
+*.dylib
+*.a
+
+# IDE
+.vscode/
+.idea/
